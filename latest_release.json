@@ -1,7 +1,6 @@
-
 {
-  "version": "1.0",
-  "mandatory": false,
-  "download_url": "",
-  "notes": "Initial ActiveSav Editor release."
+    "version": "1.0",
+    "mandatory": false,
+    "download_url": "https://example.com/test.exe",
+    "notes": "GitHub connection test"
 }
