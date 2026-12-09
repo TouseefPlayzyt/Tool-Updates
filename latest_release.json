@@ -1,6 +1,7 @@
 {
-    "version": "1.0",
+    "version": "1.1",
     "mandatory": false,
-    "download_url": "https://example.com/test.exe",
-    "notes": "GitHub connection test"
+    "download_url": "https://github.com/TouseefPlayzyt/Tool-Updates/releases/download/1.1/ActiveSav_Editor.exe",
+    "sha256": "b373386c0e396ff5d509611c3d27ed6bcb6753885bed535a2912c2693c9b5f8f",
+    "notes": "ActiveSav Editor 1.1 release"
 }
