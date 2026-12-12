@@ -1,7 +1,7 @@
 {
     "version": "1.0",
-    "mandatory": false
-    "download_url": "https://github.com/TouseefPlayzyt/Tool-Updates/releases/download/1.1/ActiveSav_Editor.exe",
-    "sha256": "b373386c0e396ff5d509611c3d27ed6bcb6753885bed535a2912c2693c9b5f8f",
-    "notes": "Mandatory update. Please update to continue using ActiveSav Editor."
+    "mandatory": false,
+    "download_url": "https://github.com/TouseefPlayzyt/Tool-Updates/releases/download/v1.0/Touseef_Playz.exe",
+    "sha256": "30a96f22485529ee834ef4cb465e27424d5ae86c2dda97e5df394f96471cd3c2",
+    "notes": "Touseef Playz v1.0 Official Release"
 }
