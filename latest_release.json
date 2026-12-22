@@ -1,7 +1,7 @@
 {
-    "version": "1.0",
-    "mandatory": false,
-    "download_url": "https://github.com/TouseefPlayzyt/Tool-Updates/releases/download/v1.0/Touseef_Playz.exe",
-    "sha256": "30a96f22485529ee834ef4cb465e27424d5ae86c2dda97e5df394f96471cd3c2",
-    "notes": "Touseef Playz v1.0 Official Release"
+    "version": "1.1",
+    "mandatory": true,
+    "download_url": "https://github.com/TouseefPlayzyt/Tool-Updates/releases/download/v1.1/Touseef_Playz.exe",
+    "sha256": "c0223d922813e1b192d043d4fc76685b3f22be35aa473e457db06f3451bb0a69",
+    "notes": "Touseef Playz v1.1 Official Release"
 }
